@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSVP - Emily & James</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">E & J</div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="#rsvp" class="nav-link active">RSVP</a></li>
+                <li><a href="accommodation.html" class="nav-link">Accommodation</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="rsvp-hero">
+        <div class="container">
+            <h1>Will you join us?</h1>
+            <p>Please RSVP by October 1st</p>
+        </div>
+    </section>
+
+    <section class="rsvp-form-section">
+        <div class="container">
+            <form id="rsvpForm" class="rsvp-form">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="fullName" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Attending</label>
+                        <select id="attending" required>
+                            <option value="">Select...</option>
+                            <option value="yes">Yes, with pleasure! 🎉</option>
+                            <option value="no">Sorry, can't make it 😔</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Number of Guests</label>
+                        <input type="number" id="guests" min="1" max="6" value="1">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Email (for updates)</label>
+                    <input type="email" id="email">
+                </div>
+                <div class="form-group">
+                    <label>Dietary Restrictions</label>
+                    <textarea id="dietary" placeholder="Vegetarian, allergies, etc..."></textarea>
+                </div>
+                <div class="form-group">
+                    <label>Song Request</label>
+                    <input type="text" id="song" placeholder="Our first dance song!">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Send RSVP</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Emily & James. Made with ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
